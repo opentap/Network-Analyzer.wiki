@@ -9,7 +9,6 @@ This plugin supports multiple measurements from Keysight Network Analyzers.
 
 ### Converters
 * Gain Compression Converters
-* IM Spectrum Converters
 * Swept IMD Converters
 * Noise Figure Converters
 * Scalar Mixer/Converter + Phase
