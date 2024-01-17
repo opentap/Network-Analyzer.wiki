@@ -4,7 +4,7 @@ Welcome to the OpenTAP Network Analyzer Plugin wiki!
 Download the plugin package [here](https://packages.opentap.io/#name=%2FPackages%2FNetwork+Analyzer)
 
 OpenTAP 
-[OpenTAP](opentap.io)
+[OpenTAP.io](opentap.io)
 
-Keysight Network Analyzer
+Keysight Network Analyzers
 [link](https://www.keysight.com/us/en/products/network-analyzers.html)
