@@ -26,5 +26,5 @@ You need to setup the x value of the markers
 Trace Limits are important configurations. Click Trace Limits button, the child step contains everything you have in your network analyzer. You can setup everything here.
 ![image](https://github.com/opentap/Network-Analyzer/assets/90785338/88ae0e5f-1a55-48a2-b630-912e5743a05e)
 
-Results:
+# Results
 After running the test steps, this is the result screenshot from Network Analyzer.
